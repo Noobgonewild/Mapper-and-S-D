@@ -251,6 +251,11 @@ Close Mudlet and use Mushclient :)
 A few screenshots on S&D and mmapper in action but their features are much much MUCH richer!
 
 <img width="3440" height="1400" alt="2026-04-16 23_22_08-NVIDIA GeForce Overlay" src="https://github.com/user-attachments/assets/d4bdcf57-3c3b-4eaa-8c4b-978059d11f46" />
+<img width="3440" height="1290" alt="2026-12-16 23_25_16-NVIDIA GeForce Overlay" src="https://github.com/user-attachments/assets/2bc70a6b-d9c3-485c-8421-c8157a9f0ccd" />
+<img width="3440" height="1294" alt="2026-12-16 23_25_00-NVIDIA GeForce Overlay" src="https://github.com/user-attachments/assets/3bb216cd-2368-4977-a3bb-1007e1c0957b" />
+<img width="3440" height="1290" alt="2026-12-16 23_24_43-NVIDIA GeForce Overlay" src="https://github.com/user-attachments/assets/737c1921-e19a-468a-a92c-c2a81bf5739b" />
+<img width="3440" height="1293" alt="2026-12-16 23_24_27-NVIDIA GeForce Overlay" src="https://github.com/user-attachments/assets/20b88019-5f1e-4ae2-85c5-f6783cbc8c63" />
+
 
 ### S&D main window:
 
@@ -258,7 +263,7 @@ A few screenshots on S&D and mmapper in action but their features are much much 
 <img width="455" height="505" alt="2026-04-16 22_54_11-Aardwolf - Mudlet 4 20 1" src="https://github.com/user-attachments/assets/7fe7463e-e443-4759-8a0c-d07a05740c15" />
 <img width="455" height="508" alt="2026-04-16 23_12_33-Aardwolf - Mudlet 4 20 1" src="https://github.com/user-attachments/assets/9f5d7a74-a1ba-4bfc-b041-4d3d6626931d" />
 
-Yes, S&D is multi window now. It transitions from window to window based on priority GQ -> quest -> CP. Clicking on a tab will manually change windows. All buttons are scoped for the selected window. i.e. xcp 1 will select first mob in quest window -> change window to cp, xcp 1 will select first cp monster etc
+S&D is multi window. It transitions from window to window based on priority GQ -> quest -> CP. Clicking on a tab will manually change windows. All buttons are scoped for the selected window. i.e. xcp 1 will select first mob in quest window -> change window to cp, xcp 1 will select first cp monster etc
 
 ### S&D consider window (conwin)
 
